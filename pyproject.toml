@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "typogenie"
+version = "0.1.0"
+description = "TypoGenie: A context-aware, multilingual text generation tool."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+  { name = "Akshith", email = "your-email@example.com" }
+]
+
+keywords = ["nlp", "text-generation", "multilingual", "ai", "ml"]
+
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent"
+]
+
+[project.urls]
+Homepage = "https://code.swecha.org/AKSHITH07/typogenie"
+Repository = "https://code.swecha.org/AKSHITH07/typogenie"
+Issues = "https://code.swecha.org/AKSHITH07/typogenie/-/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+line-length = 88
+target-version = ['py38']
+
+[tool.isort]
+profile = "black"
+
+[tool.uv]
+package = true

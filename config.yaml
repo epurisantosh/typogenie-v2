@@ -1,0 +1,18 @@
+cookie:
+  expiry_days: 30
+  key: telugukey123
+  name: telugu_textgen_cookie
+credentials:
+  usernames:
+    admin:
+      name: ప్రాథమిక యూజర్
+      password: $2b$12$KIXR5ePn6LPzkN3W2K7FXupQa5xBZB0w0vIbK0x7RPZzy3TCfkvra
+    akshithdeekshith12@gmail.com:
+      name: Akshith23
+      password: $2b$12$mSO4TMRHjw4Cdk/BsSAbyuGLZV6nTUrSr2awG0hQ3S1Rf6FdawS/q
+    akshithdeekshith@gmail.com:
+      name: akshith
+      password: $2b$12$0EFH/qRrFhcKzT.5.k3eNOoviG9kYo6AsUz.D8lsKuaGoKXCh5bYu
+    akshithnallaginnela@gmail.com:
+      name: Akshith23
+      password: $2b$12$u9IN87jlUHEQJhBBEEDosOcjRIv5ezWrwQtWl.C/zx4oHWg75LvFa

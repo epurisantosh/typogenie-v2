@@ -1,0 +1,21 @@
+project:
+  name: TypoGenie
+  description: >
+    TypoGenie is a context-aware, multilingual text generation tool that helps users
+    generate grammatically correct and meaningful text in real time. It leverages AI/ML 
+    models to provide intelligent suggestions, supports multiple languages, and includes 
+    a user-friendly web interface for seamless interaction.
+  tags:
+    - AI
+    - Machine Learning
+    - Natural Language Processing
+    - Text Generation
+    - Multilingual
+    - Python
+    - Streamlit
+    - Ollama
+    - LLM
+  license: MIT
+  version: 1.0.0
+  author: Akshith
+  repository: https://code.swecha.org/AKSHITH07/typogenie
